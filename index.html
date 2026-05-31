@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technical Teach Lab</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            padding: 20px;
+        }
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.2s;
+            border-top: 5px solid #2a5298;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .card h3 {
+            margin-bottom: 15px;
+            font-size: 1.25rem;
+            color: #1e3c72;
+            min-height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .btn-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .btn {
+            padding: 10px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: background 0.2s;
+        }
+        .btn-beginner { background-color: #e1f5fe; color: #0288d1; }
+        .btn-beginner:hover { background-color: #b3e5fc; }
+        
+        .btn-advance { background-color: #e8f5e9; color: #388e3c; }
+        .btn-advance:hover { background-color: #c8e6c9; }
+        
+        .btn-pro { background-color: #fff3e0; color: #f57c00; }
+        .btn-pro:hover { background-color: #ffe0b2; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Welcome to Technical Teach Lab</h1>
+            <p>Zero se Hero tak computer ki top 20 fields seekhein!</p>
+        </header>
+
+        <div class="grid">
+            <div class="card">
+                <h3>Web Development</h3>
+                <div class="btn-group">
+                    <a href="web-beginner.html" class="btn btn-beginner">Beginner (Zero)</a>
+                    <a href="#" class="btn btn-advance">Advance</a>
+                    <a href="#" class="btn btn-pro">Pro (Hero)</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Data Science & Analytics</h3>
+                <div class="btn-group">
+                    <a href="#" class="btn btn-beginner">Beginner (Zero)</a>
+                    <a href="#" class="btn btn-advance">Advance</a>
+                    <a href="#" class="btn btn-pro">Pro (Hero)</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Cyber Security</h3>
+                <div class="btn-group">
+                    <a href="#" class="btn btn-beginner">Beginner (Zero)</a>
+                    <a href="#" class="btn btn-advance">Advance</a>
+                    <a href="#" class="btn btn-pro">Pro (Hero)</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Artificial Intelligence (AI)</h3>
+                <div class="btn-group">
+                    <a href="#" class="btn btn-beginner">Beginner (Zero)</a>
+                    <a href="#" class="btn btn-advance">Advance</a>
+                    <a href="#" class="btn btn-pro">Pro (Hero)</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Mobile App Development</h3>
+                <div class="btn-group">
+                    <a href="#" class="btn btn-beginner">Beginner (Zero)</a>
+                    <a href="#" class="btn btn-advance">Advance</a>
+                    <a href="#" class="btn btn-pro">Pro (Hero)</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Cloud Computing</h3>
+                <div class="btn-group">
+                    <a href="#" class="btn btn-beginner">Beginner (Zero)</a>
+                    <a href="#" class="btn btn-advance">Advance</a>
+                    <a href="#" class="btn btn-pro">Pro (Hero)</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>DevOps Engineering</h3>
+                <div class="btn-group">
+                    <a href="#" class="btn btn-beginner">Beginner (Zero)</a>
+                    <a href="#" class="btn btn-advance">Advance</a>
+                    <a href="#" class="btn btn-pro">Pro (Hero)</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>UI/UX Design</h3>
+                <div class="btn-group">
+                    <a href="#" class="btn btn-beginner">Beginner (Zero)</a>
+                    <a href="#" class="btn btn-advance">Advance</a>
+                    <a href="#" class="btn btn-pro">Pro (Hero)</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Game Development</h3>
+                <div class="btn-group">
+                    <a href="#" class="btn btn-beginner">Beginner (Zero)</a>
+                    <a href="#" class="btn btn-advance">Advance</a>
+                    <a href="#" class="btn btn-pro">Pro (Hero)</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Blockchain Technology</h3>
+                <div class="btn-group">
+                    <a href="#" class="btn btn-beginner">Beginner (Zero)</a>
+                    <a href="#" class="btn btn-advance">Advance</a>
+                    <a href="#" class="btn btn-pro">Pro (Hero)</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Software Engineering</h3>
+                <div class="btn-group">
+                    <a href="#" class="btn btn-beginner">Beginner (Zero)</a>
+                    <a href="#" class="btn btn-advance">Advance</a>
+                    <a href="#" class="btn btn-pro">Pro (Hero)</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Database Administration</h3>
+                <div class="btn-group">
+                    <a href="#" class="btn btn-beginner">Beginner (Zero)</a>
+                    <a href="#" class="btn btn-advance">Advance</a>
+                    <a href="#" class="btn btn-pro">Pro (Hero)</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Networking & Hardware</h3>
+                <div class="btn-group">
+                    <a href="#" class="btn btn-beginner">Beginner (Zero)</a>
+                    <a href="#" class="btn btn-advance">Advance</a>
+                    <a href="#" class="btn btn-pro">Pro (Hero)</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Internet of Things (IoT)</h3>
+                <div class="btn-group">
+                    <a href="#" class="btn btn-beginner">Beginner (Zero)</a>
+                    <a href="#" class="btn btn-advance">Advance</a>
+                    <a href="#" class="btn btn-pro">Pro (Hero)</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Machine Learning</h3>
+                <div class="btn-group">
+                    <a href="#" class="btn btn-beginner">Beginner (Zero)</a>
+                    <a href="#" class="btn btn-advance">Advance</a>
+                    <a href="#" class="btn btn-pro">Pro (Hero)</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Digital Marketing & SEO</h3>
+                <div class="btn-group">
+                    <a href="#" class="btn btn-beginner">Beginner (Zero)</a>
+                    <a href="#" class="btn btn-advance">Advance</a>
+                    <a href="#" class="btn btn-pro">Pro (Hero)</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Ethical Hacking</h3>
+                <div class="btn-group">
+                    <a href="#" class="btn btn-beginner">Beginner (Zero)</a>
+                    <a href="#" class="btn btn-advance">Advance</a>
+                    <a href="#" class="btn btn-pro">Pro (Hero)</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>IT Project Management</h3>
+                <div class="btn-group">
+                    <a href="#" class="btn btn-beginner">Beginner (Zero)</a>
+                    <a href="#" class="btn btn-advance">Advance</a>
+                    <a href="#" class="btn btn-pro">Pro (Hero)</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Data Engineering</h3>
+                <div class="btn-group">
+                    <a href="#" class="btn btn-beginner">Beginner (Zero)</a>
+                    <a href="#" class="btn btn-advance">Advance</a>
+                    <a href="#" class="btn btn-pro">Pro (Hero)</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>AR & VR Development</h3>
+                <div class="btn-group">
+                    <a href="#" class="btn btn-beginner">Beginner (Zero)</a>
+                    <a href="#" class="btn btn-advance">Advance</a>
+                    <a href="#" class="btn btn-pro">Pro (Hero)</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
